@@ -1,0 +1,6 @@
+{
+  "name": "Bento Studio",
+  "description": "Interactive HTML & CSS Bento background and layout builder with customizable templates, real-time code editor, live preview, and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
