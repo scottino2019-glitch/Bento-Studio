@@ -668,8 +668,248 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
   },
 
   // =========================================================================
-  // 6. FOTO & VIDEO CONTAINER (PICCOLI, MEDI E FORMATO REEL/SHORTS)
+  // 6. FOTO & VIDEO CONTAINER (FOTOGRAFIE, POLAROID, GALLERIE, REEL & VIDEO)
   // =========================================================================
+  {
+    id: 'photo-square-badge-1x1',
+    title: '📸 Foto Quadrata 1:1 con Didascalia, Badge & Zoom Hover',
+    description: 'Card foto 1x1 con overlay gradient, badge di categoria in alto e didascalia con effetto zoom all\'hover',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO QUADRATA 1:1 CON BADGE & ZOOM -->
+<div class="relative col-span-1 row-span-1 rounded-3xl overflow-hidden border-2 border-slate-900 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] group flex flex-col justify-between p-4 bg-slate-900">
+  <img 
+    src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" 
+    alt="Scatto Fotografico" 
+    class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+  />
+  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+
+  <!-- Badge in alto -->
+  <div class="relative z-10 flex items-center justify-between">
+    <span class="text-[10px] font-mono font-bold bg-amber-400 text-slate-950 px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
+      ★ ARCHITETTURA
+    </span>
+    <span class="text-[10px] font-mono text-white/80 bg-black/40 backdrop-blur-md px-2 py-0.5 rounded-md">
+      1:1 RAW
+    </span>
+  </div>
+
+  <!-- Didascalia in basso -->
+  <div class="relative z-10">
+    <h4 class="text-xs sm:text-sm font-black text-white leading-snug">Geometrie Urbane Milano</h4>
+    <p class="text-[10px] text-slate-300 font-mono mt-0.5">35mm · ISO 100 · f/2.8</p>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-landscape-panoramic-2x1',
+    title: '📸 Foto Orizzontale Panoramica (2x1) Landscape con Overlay & Credits',
+    description: 'Card 2x1 panoramica orizzontale ideale per copertine, viaggi o portfolio fotografici',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO ORIZZONTALE PANORAMICA 2x1 -->
+<div class="relative col-span-1 sm:col-span-2 row-span-1 rounded-3xl overflow-hidden border-2 border-slate-900 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] group flex flex-col justify-between p-5 bg-slate-950">
+  <img 
+    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" 
+    alt="Landscape Panorama" 
+    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+  />
+  <div class="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/40 to-transparent"></div>
+
+  <div class="relative z-10 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="text-xs">📍</span>
+      <span class="text-[10px] font-mono font-bold text-white bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+        Costiera Amalfitana
+      </span>
+    </div>
+    <span class="text-[10px] font-mono text-cyan-300 bg-slate-900/80 backdrop-blur-md px-2 py-0.5 rounded-md border border-cyan-500/30">
+      GOLDEN HOUR
+    </span>
+  </div>
+
+  <div class="relative z-10 max-w-sm">
+    <span class="text-[10px] font-mono text-amber-300 font-bold uppercase">REPORTAGE #09</span>
+    <h3 class="text-sm sm:text-base font-black text-white leading-tight">Luci e Orizzonti Mediterranei</h3>
+    <p class="text-[11px] text-slate-200 mt-1 line-clamp-1">Esplorazione visiva tra rocce a strapiombo e sfumature turchesi.</p>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-portrait-washitape-1x2',
+    title: '📸 Foto Verticale Ritratto (1x2) con Nastro Washi Tape',
+    description: 'Card foto verticale 1x2 per scatti a figura intera, ritratti o lookbook con nastro adesivo in cima',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO VERTICALE RITRATTO 1x2 CON WASHI TAPE -->
+<div class="relative col-span-1 row-span-2 rounded-3xl overflow-hidden border-2 border-slate-900 shadow-[6px_6px_0px_0px_rgba(15,23,42,1)] group flex flex-col justify-between p-4 bg-slate-900">
+  <img 
+    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" 
+    alt="Ritratto Studio" 
+    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+  />
+  <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-black/30"></div>
+
+  <!-- Nastro Adesivo Washi Tape in cima -->
+  <div class="relative z-10 -mt-2 -mx-2 flex justify-center">
+    <div class="bg-amber-300 text-slate-950 font-mono text-[9px] font-black px-4 py-0.5 rotate-1 border border-dashed border-amber-600 shadow-sm uppercase tracking-widest">
+      PORTRAIT // 2026
+    </div>
+  </div>
+
+  <!-- Dettagli in basso -->
+  <div class="relative z-10 bg-slate-950/85 backdrop-blur-md p-3 rounded-2xl border border-white/10">
+    <div class="flex items-center justify-between text-[10px] font-mono text-rose-400 font-bold mb-1">
+      <span>EDITORIAL</span>
+      <span>★ 85mm f/1.4</span>
+    </div>
+    <h4 class="text-xs font-black text-white">Elena Rossi</h4>
+    <p class="text-[10px] text-slate-300 mt-0.5">Creative Director & Stylist</p>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-gallery-mosaic-2x2',
+    title: '📸 Mini Galleria Fotografica 4 Scatti (2x2 Mosaico)',
+    description: 'Card 2x2 contenente una griglia con 4 foto ad alta risoluzione e contatore scatti totali',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- MINI GALLERIA FOTOGRAFICA 2x2 MOSAICO -->
+<div class="col-span-1 sm:col-span-2 row-span-2 p-5 bg-white border-2 border-slate-900 rounded-3xl shadow-[5px_5px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
+  <!-- Header Galleria -->
+  <div class="flex items-center justify-between mb-3">
+    <div class="flex items-center gap-2">
+      <span class="text-sm">🖼️</span>
+      <h3 class="text-xs sm:text-sm font-black text-slate-900">Portfolio Scatti Recenti</h3>
+    </div>
+    <span class="text-[10px] font-mono font-bold bg-slate-100 text-slate-700 px-2.5 py-0.5 rounded-full border border-slate-200">
+      4 FOTO SELEZIONATE
+    </span>
+  </div>
+
+  <!-- Griglia 2x2 di immagini -->
+  <div class="grid grid-cols-2 gap-2.5 flex-1 my-1">
+    <div class="relative rounded-2xl overflow-hidden group border border-slate-200">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Scatto 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+      <span class="absolute bottom-1 left-1 bg-black/60 backdrop-blur-xs text-white text-[9px] font-mono px-1.5 py-0.5 rounded">01. Alpi</span>
+    </div>
+    <div class="relative rounded-2xl overflow-hidden group border border-slate-200">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=80" alt="Scatto 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+      <span class="absolute bottom-1 left-1 bg-black/60 backdrop-blur-xs text-white text-[9px] font-mono px-1.5 py-0.5 rounded">02. Notte</span>
+    </div>
+    <div class="relative rounded-2xl overflow-hidden group border border-slate-200">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=400&q=80" alt="Scatto 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+      <span class="absolute bottom-1 left-1 bg-black/60 backdrop-blur-xs text-white text-[9px] font-mono px-1.5 py-0.5 rounded">03. Nebbia</span>
+    </div>
+    <div class="relative rounded-2xl overflow-hidden group border border-slate-200">
+      <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=400&q=80" alt="Scatto 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+      <span class="absolute bottom-1 left-1 bg-black/60 backdrop-blur-xs text-white text-[9px] font-mono px-1.5 py-0.5 rounded">04. Foresta</span>
+    </div>
+  </div>
+
+  <!-- Footer con link -->
+  <div class="flex items-center justify-between text-[11px] font-bold text-slate-500 pt-2 border-t border-slate-100">
+    <span>Canon EOS R5 · RAW</span>
+    <span class="text-indigo-600 hover:text-indigo-800 cursor-pointer">Apri Gallery Completa (24) →</span>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-polaroid-vintage-frame',
+    title: '📸 Polaroid Vintage Fotografica con Spilla & Scritta a Mano (1x1)',
+    description: 'Scatto in stile Polaroid vintage con spilla metallica rossa in cima, bordo bianco e didascalia corsiva',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- POLAROID VINTAGE CON BORDO BIANCO E SPILLA -->
+<div class="col-span-1 row-span-1 p-3.5 bg-white border-2 border-slate-900 rounded-2xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between -rotate-1 hover:rotate-0 transition-transform duration-300">
+  <div class="flex justify-between items-center mb-1.5">
+    <span class="text-[9px] font-mono font-bold text-slate-400 uppercase tracking-wider">POLAROID #600</span>
+    <span class="text-sm">📍</span>
+  </div>
+
+  <!-- Riquadro Immagine Polaroid -->
+  <div class="relative aspect-square w-full rounded-lg overflow-hidden border border-slate-200 bg-slate-100 group">
+    <img 
+      src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=500&q=80" 
+      alt="Scatto Polaroid" 
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+    />
+  </div>
+
+  <!-- Scritta a mano in basso -->
+  <div class="pt-2 text-center">
+    <p class="font-serif italic font-bold text-slate-800 text-xs">Ricordi d'Estate · Luglio 2026</p>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-profile-creative-avatar-1x1',
+    title: '📸 Foto Profilo & Bio Creativa con Tag Disponibile (1x1)',
+    description: 'Card con foto profilo circolare/squadrata, badge di stato online e link social',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO PROFILO & BIO CREATIVA -->
+<div class="col-span-1 row-span-1 p-5 bg-gradient-to-br from-indigo-900 to-slate-950 text-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
+  <div class="flex items-start justify-between">
+    <!-- Avatar con indicatore online -->
+    <div class="relative">
+      <img 
+        src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80" 
+        alt="Foto Profilo" 
+        class="w-12 h-12 rounded-2xl object-cover border-2 border-indigo-400 shadow-md"
+      />
+      <span class="absolute -bottom-1 -right-1 w-3.5 h-3.5 bg-emerald-500 border-2 border-slate-950 rounded-full"></span>
+    </div>
+    
+    <span class="text-[9px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-full">
+      DISPONIBILE
+    </span>
+  </div>
+
+  <div class="my-1">
+    <h4 class="text-sm font-black text-white">Marco De Luca</h4>
+    <p class="text-[11px] text-indigo-200">UI Engineer & Motion Designer</p>
+  </div>
+
+  <div class="flex items-center gap-2 pt-1 border-t border-indigo-900/60 text-[10px] font-mono text-indigo-300">
+    <span>✦ @marcodeluca</span>
+    <span class="ml-auto text-white font-bold">Invia DM ↗</span>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-showcase-product-card-1x1',
+    title: '📸 Foto Prodotto E-Commerce / Showcase con Prezzo (1x1)',
+    description: 'Card per presentare un prodotto, un oggetto di design o un merchandising con prezzo e pulsante rapido',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO PRODOTTO SHOWCASE CON PREZZO -->
+<div class="col-span-1 row-span-1 p-4 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between group">
+  <!-- Immagine Prodotto -->
+  <div class="relative w-full h-24 rounded-2xl overflow-hidden bg-slate-100 flex items-center justify-center border border-slate-200">
+    <img 
+      src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" 
+      alt="Prodotto Design" 
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+    />
+    <span class="absolute top-1.5 left-1.5 bg-rose-500 text-white font-mono text-[9px] font-black px-2 py-0.5 rounded-full">
+      NUOVO
+    </span>
+  </div>
+
+  <!-- Info & CTA -->
+  <div class="mt-2 flex items-center justify-between">
+    <div>
+      <h4 class="text-xs font-black text-slate-900 truncate">Minimal Chrono Watch</h4>
+      <div class="text-xs font-black text-emerald-600">€ 149,00</div>
+    </div>
+    <button class="w-8 h-8 rounded-xl bg-slate-950 hover:bg-indigo-600 text-white flex items-center justify-center text-xs font-bold transition-colors">
+      +
+    </button>
+  </div>
+</div>`
+  },
   {
     id: 'video-mini-bubble-1x1',
     title: '🎬 Mini Video Bubble 1x1 (Quadrato Compatto per Loop)',
