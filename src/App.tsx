@@ -81,20 +81,24 @@ export default function App() {
       setActiveTab('html');
       let updated = htmlCode;
 
-      // 1. Se è un Header, prova a metterlo prima della griglia o in cima al contenitore
-      if (snippet.category.includes('Header')) {
-        if (updated.includes('<div class="max-w-6xl mx-auto space-y-6">')) {
-          updated = updated.replace(
-            '<div class="max-w-6xl mx-auto space-y-6">',
-            `<div class="max-w-6xl mx-auto space-y-6">\n    ${snippet.code}\n`
-          );
+      // 1. Se è un Header, sostituisci l'header esistente o inseriscilo prima della griglia
+      if (snippet.category.includes('Header') || snippet.title.includes('Header') || snippet.id.includes('header')) {
+        if (updated.includes('<header') && updated.includes('</header>')) {
+          const headerRegex = /<!--[\s\S]*?HEADER[\s\S]*?-->\s*<header[\s\S]*?<\/header>|<header[\s\S]*?<\/header>/i;
+          updated = updated.replace(headerRegex, snippet.code);
+        } else if (updated.includes('<div class="grid')) {
+          const gridIdx = updated.indexOf('<div class="grid');
+          updated = updated.substring(0, gridIdx) + `${snippet.code}\n\n    ` + updated.substring(gridIdx);
         } else {
           updated = snippet.code + '\n\n' + updated;
         }
       }
-      // 2. Se è un Footer, inseriscilo prima dell'ultimo </div> del container
+      // 2. Se è un Footer, inseriscilo prima dell'ultimo </div> del container o sostituisci il footer esistente
       else if (snippet.category.includes('Footer')) {
-        if (updated.includes('</div>\n</div>')) {
+        if (updated.includes('<footer') && updated.includes('</footer>')) {
+          const footerRegex = /<!--[\s\S]*?FOOTER[\s\S]*?-->\s*<footer[\s\S]*?<\/footer>|<footer[\s\S]*?<\/footer>/i;
+          updated = updated.replace(footerRegex, snippet.code);
+        } else if (updated.includes('</div>\n</div>')) {
           const lastIdx = updated.lastIndexOf('</div>');
           updated = updated.substring(0, lastIdx) + `\n  ${snippet.code}\n` + updated.substring(lastIdx);
         } else {
@@ -107,9 +111,17 @@ export default function App() {
         updated = updated.replace(placeholderRegex, `${snippet.code}\n      <!-- Inserisci qui un altro pezzo -->`);
       }
       // 4. Oppure inseriscilo prima della chiusura della griglia
-      else if (updated.includes('auto-rows-') && updated.includes('</div>\n\n  </div>')) {
-        const gridCloseIdx = updated.indexOf('</div>\n\n  </div>');
-        updated = updated.substring(0, gridCloseIdx) + `  ${snippet.code}\n    ` + updated.substring(gridCloseIdx);
+      else if (updated.includes('auto-rows-')) {
+        if (updated.includes('</div>\n\n    <!-- 3. FOOTER') || updated.includes('</div>\n\n    <!-- FOOTER')) {
+          const marker = updated.includes('</div>\n\n    <!-- 3. FOOTER') ? '</div>\n\n    <!-- 3. FOOTER' : '</div>\n\n    <!-- FOOTER';
+          const idx = updated.indexOf(marker);
+          updated = updated.substring(0, idx) + `\n      ${snippet.code}\n    ` + updated.substring(idx);
+        } else if (updated.includes('</div>\n\n  </div>')) {
+          const gridCloseIdx = updated.indexOf('</div>\n\n  </div>');
+          updated = updated.substring(0, gridCloseIdx) + `  ${snippet.code}\n    ` + updated.substring(gridCloseIdx);
+        } else {
+          updated = updated + '\n\n' + snippet.code;
+        }
       }
       // 5. Fallback: accoda in modo pulito
       else {

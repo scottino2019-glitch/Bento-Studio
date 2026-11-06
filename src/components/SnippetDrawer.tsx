@@ -16,11 +16,13 @@ import {
   Camera,
   Image as ImageIcon,
   BarChart2, 
+  BookOpen,
   Box,
   Layers,
   ChevronRight,
   Filter,
-  Monitor
+  Monitor,
+  Globe
 } from 'lucide-react';
 
 interface SnippetDrawerProps {
@@ -55,8 +57,10 @@ export const SnippetDrawer: React.FC<SnippetDrawerProps> = ({
     if (category.includes('Frame')) return <Monitor className="w-4 h-4 text-cyan-400 shrink-0" />;
     if (category.includes('Card')) return <Square className="w-4 h-4 text-emerald-400 shrink-0" />;
     if (category.includes('Foto') || category.includes('Video')) return <Camera className="w-4 h-4 text-rose-400 shrink-0" />;
+    if (category.includes('Grammatica') || category.includes('Cheat')) return <BookOpen className="w-4 h-4 text-amber-400 shrink-0" />;
     if (category.includes('Dati')) return <BarChart2 className="w-4 h-4 text-amber-400 shrink-0" />;
     if (category.includes('Footer')) return <Box className="w-4 h-4 text-teal-400 shrink-0" />;
+    if (category.includes('Lingue')) return <Globe className="w-4 h-4 text-emerald-400 shrink-0" />;
     return <Layers className="w-4 h-4 text-indigo-400 shrink-0" />;
   };
 

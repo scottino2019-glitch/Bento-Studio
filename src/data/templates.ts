@@ -20,31 +20,43 @@ export const BENTO_TEMPLATES: BentoTemplate[] = [
 <div class="min-h-screen font-sans p-4 sm:p-8 flex flex-col items-center">
   <div class="w-full max-w-6xl space-y-8">
     
-    <!-- 1. HEADER CON WASHI TAPE & BADGE -->
+    <!-- 1. HEADER CON WASHI TAPE, BADGE & MENU VISIBILE -->
     <header class="w-full relative">
       <!-- Nastro Washi Tape Inclinato -->
-      <div class="absolute -top-3 left-8 z-20 bg-amber-300/90 text-amber-950 text-[10px] font-mono font-black px-4 py-0.5 -rotate-2 shadow-xs uppercase tracking-widest border-t border-b border-amber-400">
+      <div class="absolute -top-3 left-6 sm:left-8 z-20 bg-amber-300 text-amber-950 text-[10px] font-mono font-black px-3.5 py-0.5 -rotate-2 shadow-xs uppercase tracking-widest border-t border-b border-amber-400">
         ★ CREATIVE STUDIO 2026
       </div>
 
-      <div class="bg-white border-2 border-slate-900 rounded-3xl p-4 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex items-center justify-between">
-        <div class="flex items-center gap-3">
-          <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white font-black text-base flex items-center justify-center shadow-md">
+      <div class="bg-white border-2 border-slate-900 rounded-3xl p-3.5 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-max">
+          <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-indigo-600 text-white font-black text-base flex items-center justify-center shadow-md">
             ⚡
           </span>
           <div>
-            <h1 class="font-black text-slate-900 text-base leading-tight">Alex Rossi · <span class="text-indigo-600">Studio</span></h1>
-            <p class="text-xs text-slate-500 font-medium">Design System & Full-Stack Creative</p>
+            <h1 class="font-black text-slate-900 text-sm sm:text-base leading-tight">Alex Rossi · <span class="text-indigo-600">Studio</span></h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Design System & Full-Stack Creative</p>
           </div>
         </div>
 
-        <div class="flex items-center gap-3">
-          <nav class="hidden md:flex items-center gap-5 text-xs font-black text-slate-700">
-            <a href="#" class="hover:text-indigo-600 transition-colors">Opere</a>
-            <a href="#" class="hover:text-indigo-600 transition-colors">Stack</a>
-            <a href="#" class="hover:text-indigo-600 transition-colors">Contatti</a>
+        <!-- Menu di Navigazione Sempre Visibile con Link Chiari -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+          <nav class="flex items-center gap-1 sm:gap-2 text-xs font-black text-slate-700 bg-slate-100/90 p-1 rounded-2xl border border-slate-200">
+            <a href="#opere" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Opere</a>
+            <a href="#stack" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Stack</a>
+            <a href="#lingue" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all flex items-center gap-1">
+              <span>Lingue</span>
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            </a>
+            <a href="#contatti" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Contatti</a>
           </nav>
-          <button class="px-4 py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105">
+
+          <!-- Selettore Lingua Rapido -->
+          <div class="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 text-[11px] font-bold">
+            <button class="px-2 py-1 bg-white text-slate-900 rounded-lg shadow-xs font-black">IT</button>
+            <button class="px-2 py-1 text-slate-500 hover:text-slate-900 transition-colors">EN</button>
+          </div>
+
+          <button class="px-3.5 py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105 shrink-0">
             Contattami ✉️
           </button>
         </div>
@@ -585,6 +597,443 @@ export const BENTO_TEMPLATES: BentoTemplate[] = [
       </div>
       <button class="px-6 py-3 bg-slate-950 hover:bg-slate-900 text-white font-black text-xs rounded-2xl border-2 border-slate-950 shadow-[3px_3px_0px_0px_rgba(255,255,255,1)] transition-transform hover:scale-105">
         Parla con Me ☕
+      </button>
+    </footer>
+
+  </div>
+</div>`
+  },
+  {
+    id: 'polyglot-language-learner-bento',
+    name: '🌍 Polyglot & Language Learner Studio (QCER & Lingue)',
+    category: 'Lingue & Studio',
+    description: 'Bento layout interattivo per studio delle lingue: Hero Interattivo con switcher lingue e streak, Quiz spazioso a risposta multipla 2x2, Cloze test (completa la frase 2x2), Dialogo situazionale reale 2x2, Cartolina fotografica di viaggio con audio, Radar Falsi Amici e Flashcard fonetica.',
+    thumbnailGradient: 'from-emerald-600 via-teal-500 to-amber-400',
+    css: `body {
+  background-color: #f6f8f7;
+  background-image: 
+    radial-gradient(#10b981 1.1px, transparent 1.1px),
+    linear-gradient(rgba(16, 185, 129, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px, 100% 100%;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}`,
+    html: `<!-- CANVAS BENTO: POLYGLOT & LANGUAGE LEARNER STUDIO -->
+<div class="min-h-screen font-sans p-4 sm:p-8 flex flex-col items-center">
+  <div class="w-full max-w-6xl space-y-8">
+    
+    <!-- 1. HEADER MULTILINGUA CON SWITCHER E MENU SEMPRE VISIBILE -->
+    <header class="w-full relative">
+      <div class="absolute -top-3 left-6 sm:left-8 z-20 bg-emerald-400 text-emerald-950 text-[10px] font-mono font-black px-3.5 py-0.5 -rotate-2 shadow-xs uppercase tracking-widest border-t border-b border-emerald-500">
+        ★ POLYGLOT HUB 2026
+      </div>
+
+      <div class="bg-white border-2 border-slate-900 rounded-3xl p-3.5 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-max">
+          <span class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-600 text-white font-black text-lg flex items-center justify-center shadow-md">
+            🌍
+          </span>
+          <div>
+            <h1 class="font-black text-slate-900 text-sm sm:text-base leading-tight">Elena Moretti · <span class="text-emerald-600">Polyglot</span></h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Interprete & Language Coach (4 Lingue)</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+          <nav class="flex items-center gap-1 sm:gap-2 text-xs font-black text-slate-700 bg-slate-100/90 p-1 rounded-2xl border border-slate-200">
+            <a href="#hero-lab" class="px-2.5 py-1 rounded-xl bg-white text-emerald-700 shadow-xs">Studio</a>
+            <a href="#quiz" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Quiz</a>
+            <a href="#esercizi" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Esercizi</a>
+            <a href="#dialogo" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Dialogo</a>
+            <a href="#foto" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Cultura</a>
+          </nav>
+
+          <!-- Selettore Lingua Pillola -->
+          <div class="flex items-center bg-slate-100 p-0.5 rounded-2xl border border-slate-300 text-[11px] font-black">
+            <button class="px-2 py-1 bg-emerald-500 text-white rounded-xl shadow-xs">🇮🇹 IT</button>
+            <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">EN</button>
+            <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">ES</button>
+            <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">JA</button>
+          </div>
+
+          <button class="px-3.5 py-2 bg-emerald-500 hover:bg-emerald-400 text-white font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105 shrink-0">
+            Prenota Coach ✉️
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. GRIGLIA BENTO LINGUE & POLYGLOT -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[160px] gap-5">
+      
+      <!-- A. HERO INTERATTIVO STUDIO LINGUE (2x2) -->
+      <div id="hero-lab" class="relative col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-6 sm:p-8 bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900 text-white rounded-[2.5rem] rounded-tr-lg border-3 border-slate-950 shadow-[6px_6px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+        <div class="absolute -top-3 right-8 bg-amber-300 text-amber-950 text-[10px] font-mono font-black px-4 py-1 rotate-3 shadow-md uppercase tracking-wider border-t border-b border-amber-400">
+          ★ INTERACTIVE LANGUAGE LAB
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-xs font-mono font-black rounded-full border border-white/30 flex items-center gap-1.5">
+              <span>🌍</span> POLYGLOT STUDIO
+            </span>
+            <span class="text-[11px] font-mono bg-emerald-950/80 text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-400/40 font-bold flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+              42.8k studenti attivi
+            </span>
+          </div>
+
+          <div class="flex items-center gap-1.5 bg-amber-400 text-slate-950 px-3 py-1 rounded-full font-black text-xs shadow-md border-2 border-slate-900">
+            <span>🔥</span>
+            <span>18 GIORNI DI FILA</span>
+            <span class="text-[10px] bg-amber-500/80 px-1.5 rounded text-amber-950">+120 XP</span>
+          </div>
+        </div>
+
+        <div class="my-3 space-y-2.5">
+          <div class="flex flex-wrap items-center gap-1.5 bg-black/30 backdrop-blur-md p-1.5 rounded-2xl border border-white/10 w-fit">
+            <button class="px-3 py-1 rounded-xl bg-white text-emerald-950 font-black text-xs shadow-md transition-all">
+              🇮🇹 Ciao!
+            </button>
+            <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+              🇬🇧 Hello!
+            </button>
+            <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+              🇪🇸 ¡Hola!
+            </button>
+            <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+              🇫🇷 Bonjour!
+            </button>
+            <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+              🇯🇵 こんにちは!
+            </button>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-black tracking-tight leading-tight">
+            Padroneggia ogni sfumatura, dal primo saluto al livello madrelingua.
+          </h2>
+
+          <p class="text-xs sm:text-sm text-emerald-100 font-medium leading-relaxed max-w-xl">
+            Esercizi contestuali, pronunce fonetiche autentiche e schede di grammatica viva per pensare direttamente nella lingua che studi.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/20">
+          <div class="flex items-center gap-1.5 text-xs font-mono">
+            <span class="text-emerald-200 text-[11px] font-bold">LIVELLO:</span>
+            <span class="px-2 py-0.5 bg-white/10 rounded text-white font-bold">A1-A2</span>
+            <span class="px-2 py-0.5 bg-amber-400 text-slate-950 rounded font-black">B1-B2 ✓</span>
+            <span class="px-2 py-0.5 bg-white/10 rounded text-white font-bold">C1-C2</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button class="flex items-center gap-1.5 px-3 py-1.5 bg-emerald-950/80 text-emerald-200 rounded-xl text-xs font-black border border-emerald-400/40 shadow-xs">
+              <span>🔊</span> Pronuncia
+            </button>
+            <button class="px-3.5 py-1.5 bg-white text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)]">
+              Inizia Pratica ➔
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- B. CARTOLINA FOTOGRAFICA & VOCABOLARIO DA VIAGGIO (1x1) -->
+      <div id="foto" class="relative col-span-1 row-span-1 p-3.5 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between group rotate-[-1deg] hover:rotate-0 transition-all overflow-hidden">
+        <div class="absolute -top-2.5 left-6 z-10 bg-amber-300 text-amber-950 text-[9px] font-mono font-black px-2.5 py-0.5 -rotate-3 border-t border-b border-amber-400">
+          KYOTO · 2026 ⛩️
+        </div>
+
+        <div class="relative w-full h-24 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 mt-1">
+          <img 
+            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" 
+            alt="Kyoto Street View" 
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+          <span class="absolute bottom-1.5 right-1.5 bg-slate-950/80 backdrop-blur-xs text-white font-mono text-[9px] px-2 py-0.5 rounded-md">
+            📍 Gion District
+          </span>
+        </div>
+
+        <div class="mt-1.5 flex items-center justify-between">
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-xs font-black text-slate-900">路地</span>
+              <span class="text-[10px] font-mono text-indigo-600 font-bold">/ro·ji/</span>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium">Vicolo tradizionale giapponese</p>
+          </div>
+          <button class="w-7 h-7 rounded-xl bg-slate-100 hover:bg-amber-400 hover:text-slate-950 text-slate-700 flex items-center justify-center text-xs transition-colors" title="Ascolta Audio">
+            🔊
+          </button>
+        </div>
+      </div>
+
+      <!-- C. FLASHCARD PAROLA DEL GIORNO (1x1) -->
+      <div id="flashcard" class="relative col-span-1 row-span-1 p-5 bg-[#fffbeb] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] rotate-1 hover:rotate-0 transition-transform flex flex-col justify-between overflow-hidden">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-300 text-amber-950 text-[9px] font-mono font-black px-3 py-0.5 -rotate-2 border-t border-b border-amber-400">
+          PAROLA DEL GIORNO 📖
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <span class="text-[10px] font-mono font-bold text-amber-800 uppercase">Giapponese</span>
+          <button class="w-6 h-6 rounded-full bg-amber-200 hover:bg-amber-300 text-amber-950 flex items-center justify-center text-xs">🔊</button>
+        </div>
+
+        <div class="my-1">
+          <div class="flex items-baseline gap-2">
+            <span class="text-xl font-black text-slate-900">木漏れ日</span>
+            <span class="text-xs font-mono text-slate-500">Komorebi</span>
+          </div>
+          <p class="text-[11px] text-slate-700 font-medium leading-tight mt-0.5">
+            Luce del sole filtrata dalle foglie degli alberi.
+          </p>
+        </div>
+
+        <div class="text-[9px] text-amber-900 font-mono font-bold flex justify-between border-t border-amber-200 pt-1">
+          <span>Fonetica: /ko.mo.ɾe.bi/</span>
+          <span>JLPT N3</span>
+        </div>
+      </div>
+
+      <!-- D. QUIZ VOCABOLARIO & GRAMMATICA INTERATTIVO (2x2 - SPAZIOSO SENZA OVERFLOW) -->
+      <div id="quiz" class="col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-5 sm:p-6 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-sm shadow-xs">
+              🎯
+            </span>
+            <div>
+              <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Quiz Vocabolario Rapido</h3>
+              <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium">Trova il sinonimo più accurato · Livello B2 / C1</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-[10px] sm:text-xs font-mono font-bold bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full border border-amber-300">
+              Quesito 03 / 10
+            </span>
+            <span class="text-[10px] sm:text-xs font-black text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+              +50 XP
+            </span>
+          </div>
+        </div>
+
+        <div class="my-3 space-y-3">
+          <div class="text-sm sm:text-base font-black text-slate-900 leading-snug">
+            Cosa significa la parola inglese <span class="bg-amber-200 px-2 py-0.5 rounded font-mono text-amber-950">“Ubiquitous”</span>?
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
+            <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+              <span class="font-medium text-slate-700">A. Molto raro e prezioso</span>
+              <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+            </button>
+
+            <button class="p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-left flex items-center justify-between font-bold text-emerald-950 shadow-xs">
+              <span>B. Presente ovunque / Onnipresente</span>
+              <span class="text-xs text-emerald-600 font-black">✓ Esatto!</span>
+            </button>
+
+            <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+              <span class="font-medium text-slate-700">C. Antico e fuori uso</span>
+              <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+            </button>
+
+            <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+              <span class="font-medium text-slate-700">D. Rapido e imprevedibile</span>
+              <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="text-xs text-slate-700 bg-amber-50/80 rounded-2xl p-3 border border-amber-200 leading-relaxed font-sans">
+          <div class="flex items-center gap-1.5 font-black text-amber-950 text-xs mb-1">
+            <span>💡</span> Spiegazione & Contesto:
+          </div>
+          <div>
+            Deriva dal latino <em>ubique</em> ("dappertutto"). Esempio: <em>“Smartphones have become ubiquitous in modern society.”</em>
+          </div>
+        </div>
+      </div>
+
+      <!-- E. ESERCIZIO: COMPLETA LA FRASE (CLOZE TEST 2x2 - SPAZIOSO SENZA OVERFLOW) -->
+      <div id="esercizi" class="col-span-1 sm:col-span-2 row-span-2 min-h-[320px] p-5 sm:p-6 bg-[#f0fdf4] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+        <div class="flex items-center justify-between pb-3 border-b border-emerald-200">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-black text-sm shadow-xs">
+              ✏️
+            </span>
+            <div>
+              <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Completa la Frase (Cloze Test)</h3>
+              <p class="text-[10px] sm:text-[11px] text-emerald-800 font-medium">Grammatica Avanzata · Livello C1</p>
+            </div>
+          </div>
+          <span class="text-[10px] sm:text-xs font-mono font-bold bg-emerald-100 text-emerald-950 px-2.5 py-1 rounded-full border border-emerald-300">
+            Condizionali Irreali
+          </span>
+        </div>
+
+        <div class="my-3 space-y-3">
+          <div class="text-sm sm:text-base font-black text-slate-900 leading-relaxed bg-white/70 p-3.5 rounded-2xl border border-emerald-200">
+            “If I <span class="border-b-2 border-dashed border-emerald-600 font-mono text-emerald-700 px-2 py-0.5 bg-emerald-100 rounded">_______</span> earlier this morning, I wouldn't have missed the flight.”
+          </div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+            <button class="p-3 text-xs sm:text-sm font-bold bg-white border-2 border-slate-200 rounded-xl text-slate-700 hover:border-slate-900 transition-colors text-center">
+              left
+            </button>
+            <button class="p-3 text-xs sm:text-sm font-black bg-emerald-600 text-white rounded-xl shadow-xs border-2 border-emerald-700 text-center">
+              had left ✓
+            </button>
+            <button class="p-3 text-xs sm:text-sm font-bold bg-white border-2 border-slate-200 rounded-xl text-slate-700 hover:border-slate-900 transition-colors text-center">
+              would leave
+            </button>
+          </div>
+        </div>
+
+        <div class="space-y-1.5 text-xs text-emerald-950 bg-white/90 p-3 rounded-2xl border border-emerald-300">
+          <div class="font-bold flex items-center justify-between">
+            <span>💡 Regola: <strong>Third Conditional</strong></span>
+            <span class="font-mono text-[10px] text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Formula: If + Past Perfect</span>
+          </div>
+          <p class="text-[11px] text-emerald-900 leading-snug">
+            Si usa <em>had left</em> perché l'azione si riferisce a una situazione passata non verificatasi e alle sue conseguenze immaginarie.
+          </p>
+        </div>
+      </div>
+
+      <!-- F. DIALOGO SITUAZIONALE AL BAR A PARIGI (2x2 - SPAZIOSO SENZA OVERFLOW) -->
+      <div id="dialogo" class="col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-5 sm:p-6 bg-[#f8fafc] border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-sm shadow-xs">
+              ☕
+            </span>
+            <div>
+              <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Dialogo Reale: Al Bar a Parigi</h3>
+              <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium">Francese pratico · Ordinare con scioltezza naturale</p>
+            </div>
+          </div>
+          <span class="text-[10px] sm:text-xs font-mono font-bold bg-indigo-100 text-indigo-950 px-2.5 py-1 rounded-full border border-indigo-200">
+            🇫🇷 Situational French
+          </span>
+        </div>
+
+        <div class="space-y-2.5 my-3 text-xs sm:text-sm">
+          <div class="flex items-start gap-3">
+            <span class="w-8 h-8 rounded-xl bg-slate-900 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">Tu</span>
+            <div class="bg-white p-3 rounded-2xl border-2 border-slate-200 shadow-2xs flex-1">
+              <p class="font-bold text-slate-900 text-xs sm:text-sm leading-snug">
+                “Bonjour ! Un café allongé et un croissant au beurre, s'il vous plaît.”
+              </p>
+              <span class="text-[11px] text-slate-500 font-medium mt-0.5 block">
+                “Buongiorno! Un caffè lungo e un cornetto al burro, per favore.”
+              </span>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <span class="w-8 h-8 rounded-xl bg-indigo-600 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">Bar</span>
+            <div class="bg-indigo-50/90 p-3 rounded-2xl border-2 border-indigo-200 shadow-2xs flex-1">
+              <p class="font-bold text-indigo-950 text-xs sm:text-sm leading-snug">
+                “Avec grand plaisir ! Sur place ou à emporter ?”
+              </p>
+              <span class="text-[11px] text-indigo-700 font-medium mt-0.5 block">
+                “Con molto piacere! Da consumare qui o da asporto?”
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-amber-50/90 p-3 rounded-2xl border border-amber-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="text-amber-950 font-medium text-[11px] sm:text-xs">
+            💡 Galateo linguistico: in Francia saluta sempre con <strong>“Bonjour”</strong> prima di ordinare!
+          </div>
+          <button class="px-3 py-1 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-[11px] border border-slate-900 flex items-center gap-1 shrink-0 transition-transform active:scale-95 shadow-xs">
+            <span>🔊</span> Ascolta Audio
+          </button>
+        </div>
+      </div>
+
+      <!-- G. AUDIO LISTENING & PRONUNCIA IPA (1x1) -->
+      <div id="audio" class="col-span-1 row-span-1 p-5 bg-[#0f172a] text-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+        <div class="flex items-center justify-between">
+          <span class="text-[10px] font-mono text-cyan-400 font-bold uppercase flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+            <span>PRONUNCIA LAB</span>
+          </span>
+          <span class="text-[9px] font-mono bg-emerald-950 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-500/30">98% Match</span>
+        </div>
+
+        <div class="my-1">
+          <div class="text-sm font-black text-white">“Thoroughly”</div>
+          <div class="text-[11px] font-mono text-cyan-300">/ˈθʌr.ə.li/ · UK RP</div>
+          <div class="flex items-center gap-1 h-3.5 my-1.5 bg-slate-900 p-1 rounded-lg">
+            <span class="w-1 bg-cyan-400 h-2 rounded-full"></span>
+            <span class="w-1 bg-cyan-400 h-3 rounded-full"></span>
+            <span class="w-1 bg-cyan-300 h-3.5 rounded-full"></span>
+            <span class="w-1 bg-cyan-400 h-2 rounded-full"></span>
+            <span class="w-1 bg-cyan-400 h-3 rounded-full"></span>
+            <span class="w-1 bg-cyan-300 h-3 rounded-full"></span>
+          </div>
+        </div>
+
+        <div class="flex justify-between items-center text-[10px] font-mono text-slate-400 border-t border-slate-800 pt-1">
+          <span class="text-cyan-400 font-bold cursor-pointer">▶ Ascolta Audio</span>
+          <span>1.0x Normal</span>
+        </div>
+      </div>
+
+      <!-- H. TRAPPOLA DEI FALSI AMICI (FALSE FRIENDS ALERT) (1x1) -->
+      <div id="falsi-amici" class="relative col-span-1 row-span-1 p-5 bg-[#fff1f2] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] rotate-1 hover:rotate-0 transition-transform flex flex-col justify-between overflow-hidden">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-rose-500 text-white text-[9px] font-mono font-black px-3 py-0.5 -rotate-1 border-t border-b border-rose-700 uppercase tracking-widest shadow-xs">
+          ⚠️ FALSE FRIEND ALERT
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <span class="text-xs font-black text-rose-950">Inglese ⇄ Italiano</span>
+          <span class="text-[10px] bg-rose-200 text-rose-900 font-mono font-bold px-1.5 rounded">Frequenza: Alta</span>
+        </div>
+
+        <div class="my-1 space-y-1 text-xs">
+          <div class="font-mono text-sm font-black text-slate-950 flex items-center justify-between">
+            <span>“Actually”</span>
+            <span class="text-rose-600 text-xs font-bold font-sans">≠ Attualmente</span>
+          </div>
+
+          <div class="space-y-1 bg-white p-2 rounded-xl border border-rose-200">
+            <div class="flex items-start gap-1.5 text-[11px]">
+              <span class="text-rose-600 font-bold shrink-0">❌ NON:</span>
+              <span class="text-slate-600">Adesso / In questo periodo</span>
+            </div>
+            <div class="flex items-start gap-1.5 text-[11px]">
+              <span class="text-emerald-700 font-black shrink-0">✅ MA:</span>
+              <span class="text-slate-900 font-bold">In realtà / A dire il vero</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-[10px] text-rose-900 font-medium border-t border-rose-200 pt-1">
+          💡 Per "attualmente" usa: <strong>Currently</strong> o <strong>Nowadays</strong>.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3. FOOTER MULTILINGUA COLORATO -->
+    <footer class="w-full mt-10 p-6 sm:p-8 bg-emerald-500 border-3 border-slate-950 rounded-3xl shadow-[6px_6px_0px_0px_rgba(15,23,42,1)] text-slate-950 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-1 text-center md:text-left">
+        <span class="px-3 py-1 bg-slate-950 text-emerald-300 text-xs font-black uppercase rounded-lg">
+          WORLDWIDE COMMUNICATOR
+        </span>
+        <h3 class="text-2xl font-black tracking-tight text-slate-950 mt-1">
+          Parliamo la stessa lingua, ovunque tu sia.
+        </h3>
+        <p class="text-xs text-emerald-950 font-bold">Traduzioni tecniche, localizzazione UI/UX e percorsi bento personalizzati.</p>
+      </div>
+      <button class="px-6 py-3 bg-slate-950 hover:bg-slate-900 text-white font-black text-xs rounded-2xl border-2 border-slate-950 shadow-[3px_3px_0px_0px_rgba(255,255,255,1)] transition-transform hover:scale-105 shrink-0">
+        Richiedi Preventivo 🌐
       </button>
     </footer>
 

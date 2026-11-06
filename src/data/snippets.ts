@@ -88,25 +88,25 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
     ★ CREATIVE STUDIO 2026
   </div>
 
-  <div class="bg-white border-2 border-slate-900 rounded-3xl p-4 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex items-center justify-between">
-    <div class="flex items-center gap-3">
-      <span class="w-10 h-10 rounded-2xl bg-indigo-600 text-white font-black text-base flex items-center justify-center shadow-md">
+  <div class="bg-white border-2 border-slate-900 rounded-3xl p-3.5 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3 min-w-max">
+      <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-indigo-600 text-white font-black text-base flex items-center justify-center shadow-md">
         ⚡
       </span>
       <div>
-        <h1 class="font-black text-slate-900 text-base leading-tight">Alex Rossi · <span class="text-indigo-600">Studio</span></h1>
-        <p class="text-xs text-slate-500 font-medium">Design System & Full-Stack Creative</p>
+        <h1 class="font-black text-slate-900 text-sm sm:text-base leading-tight">Alex Rossi · <span class="text-indigo-600">Studio</span></h1>
+        <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Design System & Full-Stack Creative</p>
       </div>
     </div>
 
-    <!-- Nav Links & CTA -->
-    <div class="flex items-center gap-3">
-      <nav class="hidden md:flex items-center gap-5 text-xs font-black text-slate-700">
-        <a href="#" class="hover:text-indigo-600 transition-colors">Opere</a>
-        <a href="#" class="hover:text-indigo-600 transition-colors">Stack</a>
-        <a href="#" class="hover:text-indigo-600 transition-colors">Diario</a>
+    <!-- Nav Links & CTA (Sempre Visibili) -->
+    <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+      <nav class="flex items-center gap-1 sm:gap-2 text-xs font-black text-slate-700 bg-slate-100/90 p-1 rounded-2xl border border-slate-200">
+        <a href="#opere" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Opere</a>
+        <a href="#stack" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Stack</a>
+        <a href="#diario" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-indigo-600 transition-all">Diario</a>
       </nav>
-      <button class="px-4 py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105">
+      <button class="px-3.5 py-1.5 sm:px-4 sm:py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105 shrink-0">
         Contattami ✉️
       </button>
     </div>
@@ -121,7 +121,7 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
     type: 'html',
     code: `<!-- HEADER PILLOLA FLUTTUANTE DARK -->
 <header class="w-full max-w-4xl mx-auto mb-8 sticky top-4 z-40">
-  <div class="bg-slate-900/90 backdrop-blur-xl border border-slate-700 rounded-full px-5 py-3 shadow-2xl flex items-center justify-between">
+  <div class="bg-slate-900/90 backdrop-blur-xl border border-slate-700 rounded-full px-4 sm:px-5 py-2.5 sm:py-3 shadow-2xl flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
     <div class="flex items-center gap-2.5">
       <span class="w-8 h-8 rounded-full bg-gradient-to-tr from-cyan-400 to-indigo-500 flex items-center justify-center text-slate-950 font-black text-xs">
         ⚡
@@ -129,13 +129,13 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
       <span class="font-black text-sm text-white tracking-tight">STUDIO<span class="text-cyan-400">.DEV</span></span>
     </div>
 
-    <nav class="hidden md:flex items-center gap-6 text-xs font-bold text-slate-300">
-      <a href="#" class="text-white hover:text-cyan-400 transition-colors">Progetti</a>
-      <a href="#" class="hover:text-cyan-400 transition-colors">Stack</a>
-      <a href="#" class="hover:text-cyan-400 transition-colors">Contatti</a>
+    <nav class="flex items-center gap-2 sm:gap-5 text-xs font-bold text-slate-300 bg-slate-800/80 px-3 py-1 rounded-full border border-slate-700">
+      <a href="#progetti" class="text-white hover:text-cyan-400 transition-colors">Progetti</a>
+      <a href="#stack" class="hover:text-cyan-400 transition-colors">Stack</a>
+      <a href="#contatti" class="hover:text-cyan-400 transition-colors">Contatti</a>
     </nav>
 
-    <button class="px-4 py-1.5 bg-cyan-400 hover:bg-cyan-300 text-slate-950 rounded-full text-xs font-black transition-all shadow-md">
+    <button class="px-4 py-1.5 bg-cyan-400 hover:bg-cyan-300 text-slate-950 rounded-full text-xs font-black transition-all shadow-md shrink-0">
       Disponibile ↗
     </button>
   </div>
@@ -272,6 +272,93 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
     <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs font-mono rounded-xl border border-slate-700">React 19</span>
     <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs font-mono rounded-xl border border-slate-700">Tailwind</span>
   </div>
+</div>`
+  },
+  {
+    id: 'hero-interactive-language-studio',
+    title: '🌟 Hero Interattivo Studio Lingue con Switcher, Audio & Streak (2x2)',
+    description: 'Hero bento immersivo 2x2 per lingue con tab interattive (IT, EN, ES, FR, JA), pronuncia audio, indicatore di livello QCER e streak giornaliera con fiamma',
+    category: '3. Hero Sections',
+    type: 'html',
+    code: `<!-- HERO INTERATTIVO STUDIO LINGUE (2x2) -->
+<div class="relative col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-6 sm:p-8 bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900 text-white rounded-[2.5rem] rounded-tr-lg border-3 border-slate-950 shadow-[6px_6px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  
+  <!-- Nastro Washi Tape Inclinato -->
+  <div class="absolute -top-3 right-8 bg-amber-300 text-amber-950 text-[10px] font-mono font-black px-4 py-1 rotate-3 shadow-md uppercase tracking-wider border-t border-b border-amber-400">
+    ★ INTERACTIVE LANGUAGE LAB
+  </div>
+
+  <!-- Barra Superiore: Badge Livello & Streak Interattiva -->
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div class="flex items-center gap-2">
+      <span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-xs font-mono font-black rounded-full border border-white/30 flex items-center gap-1.5">
+        <span>🌍</span> POLYGLOT STUDIO
+      </span>
+      <span class="text-[11px] font-mono bg-emerald-950/80 text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-400/40 font-bold flex items-center gap-1">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        42.8k studenti attivi
+      </span>
+    </div>
+
+    <!-- Streak Giornaliera con Fiamma -->
+    <div class="flex items-center gap-1.5 bg-amber-400 text-slate-950 px-3 py-1 rounded-full font-black text-xs shadow-md border-2 border-slate-900">
+      <span>🔥</span>
+      <span>18 GIORNI DI FILA</span>
+      <span class="text-[10px] bg-amber-500/80 px-1.5 rounded text-amber-950">+120 XP</span>
+    </div>
+  </div>
+
+  <!-- Contenuto Centrale: Switcher Lingue Interattivo & Titolo Dinamico -->
+  <div class="my-4 space-y-3">
+    <!-- Tab Lingue Selezionabili -->
+    <div class="flex flex-wrap items-center gap-1.5 bg-black/30 backdrop-blur-md p-1.5 rounded-2xl border border-white/10 w-fit">
+      <button class="px-3 py-1 rounded-xl bg-white text-emerald-950 font-black text-xs shadow-md transition-all">
+        🇮🇹 Ciao!
+      </button>
+      <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+        🇬🇧 Hello!
+      </button>
+      <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+        🇪🇸 ¡Hola!
+      </button>
+      <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+        🇫🇷 Bonjour!
+      </button>
+      <button class="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition-all">
+        🇯🇵 こんにちは!
+      </button>
+    </div>
+
+    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-tight">
+      Padroneggia ogni sfumatura, dal primo saluto al livello madrelingua.
+    </h2>
+
+    <p class="text-xs sm:text-sm text-emerald-100 font-medium leading-relaxed max-w-xl">
+      Esercizi mirati, quiz contestuali, pronunce fonetiche autentiche e schede di grammatica viva per pensare direttamente nella lingua che studi.
+    </p>
+  </div>
+
+  <!-- Barra Inferiore Interattiva: Pulsanti Azione, Audio e Livelli QCER -->
+  <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/20">
+    <!-- Selettore Livello QCER Rapido -->
+    <div class="flex items-center gap-1.5 text-xs font-mono">
+      <span class="text-emerald-200 text-[11px] font-bold">LIVELLO:</span>
+      <span class="px-2.5 py-1 bg-white/10 hover:bg-white/20 rounded-lg text-white font-bold cursor-pointer">A1-A2</span>
+      <span class="px-2.5 py-1 bg-amber-400 text-slate-950 rounded-lg font-black shadow-xs cursor-pointer">B1-B2 Intermedio ✓</span>
+      <span class="px-2.5 py-1 bg-white/10 hover:bg-white/20 rounded-lg text-white font-bold cursor-pointer">C1-C2</span>
+    </div>
+
+    <!-- Pulsanti Azione: Audio Pronuncia & Inizia Sessione -->
+    <div class="flex items-center gap-2">
+      <button class="flex items-center gap-1.5 px-3 py-2 bg-emerald-950/80 hover:bg-emerald-900 text-emerald-200 rounded-xl text-xs font-black border border-emerald-400/40 transition-colors shadow-xs">
+        <span>🔊</span> Ascolta Audio
+      </button>
+      <button class="px-4 py-2 bg-white hover:bg-emerald-50 text-slate-950 font-black rounded-xl text-xs border-2 border-slate-900 shadow-[3px_3px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105">
+        Inizia Pratica ➔
+      </button>
+    </div>
+  </div>
+
 </div>`
   },
 
@@ -879,33 +966,87 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
 </div>`
   },
   {
-    id: 'photo-showcase-product-card-1x1',
-    title: '📸 Foto Prodotto E-Commerce / Showcase con Prezzo (1x1)',
-    description: 'Card per presentare un prodotto, un oggetto di design o un merchandising con prezzo e pulsante rapido',
+    id: 'photo-language-travel-postcard-1x1',
+    title: '📸 Cartolina Fotografica & Vocabolario da Viaggio (1x1)',
+    description: 'Card bento per mostrare foto di viaggi ed esperienze culturali con didascalia bilingue, audio e nastro washi',
     category: '6. Foto & Video',
     type: 'html',
-    code: `<!-- FOTO PRODOTTO SHOWCASE CON PREZZO -->
-<div class="col-span-1 row-span-1 p-4 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between group">
-  <!-- Immagine Prodotto -->
-  <div class="relative w-full h-24 rounded-2xl overflow-hidden bg-slate-100 flex items-center justify-center border border-slate-200">
+    code: `<!-- CARTOLINA FOTOGRAFICA & VOCABOLARIO DA VIAGGIO (1x1) -->
+<div class="relative col-span-1 row-span-1 p-3.5 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between group rotate-[-1deg] hover:rotate-0 transition-all overflow-hidden">
+  <!-- Washi Tape Angolare -->
+  <div class="absolute -top-2.5 left-6 z-10 bg-amber-300 text-amber-950 text-[9px] font-mono font-black px-2.5 py-0.5 -rotate-3 border-t border-b border-amber-400">
+    KYOTO · 2026 ⛩️
+  </div>
+
+  <!-- Foto Scenica Reale -->
+  <div class="relative w-full h-24 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 mt-1">
     <img 
-      src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" 
-      alt="Prodotto Design" 
-      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" 
+      alt="Kyoto Street View" 
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
     />
-    <span class="absolute top-1.5 left-1.5 bg-rose-500 text-white font-mono text-[9px] font-black px-2 py-0.5 rounded-full">
-      NUOVO
+    <span class="absolute bottom-1.5 right-1.5 bg-slate-950/80 backdrop-blur-xs text-white font-mono text-[9px] px-2 py-0.5 rounded-md">
+      📍 Gion District
     </span>
   </div>
 
-  <!-- Info & CTA -->
-  <div class="mt-2 flex items-center justify-between">
+  <!-- Didascalia Bilingue & Pronuncia -->
+  <div class="mt-1.5 flex items-center justify-between">
     <div>
-      <h4 class="text-xs font-black text-slate-900 truncate">Minimal Chrono Watch</h4>
-      <div class="text-xs font-black text-emerald-600">€ 149,00</div>
+      <div class="flex items-center gap-1.5">
+        <span class="text-xs font-black text-slate-900">路地</span>
+        <span class="text-[10px] font-mono text-indigo-600 font-bold">/ro·ji/</span>
+      </div>
+      <p class="text-[10px] text-slate-500 font-medium">Vicolo tradizionale giapponese</p>
     </div>
-    <button class="w-8 h-8 rounded-xl bg-slate-950 hover:bg-indigo-600 text-white flex items-center justify-center text-xs font-bold transition-colors">
-      +
+    <button class="w-7 h-7 rounded-xl bg-slate-100 hover:bg-amber-400 hover:text-slate-950 text-slate-700 flex items-center justify-center text-xs transition-colors" title="Ascolta Audio">
+      🔊
+    </button>
+  </div>
+</div>`
+  },
+  {
+    id: 'photo-cultural-immersion-2x1',
+    title: '📸 Foto Card Culturale & Viaggi Panoramica (2x1)',
+    description: 'Card bento fotografica panoramica 2x1 per mostrare scorci di viaggio, immersioni linguistiche reali, didascalia bilingue e audio',
+    category: '6. Foto & Video',
+    type: 'html',
+    code: `<!-- FOTO CARD CULTURALE & VIAGGI PANORAMICA (2x1) -->
+<div class="relative col-span-1 sm:col-span-2 row-span-1 rounded-3xl overflow-hidden border-2 border-slate-900 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] group flex flex-col justify-between p-5 bg-slate-950">
+  <img 
+    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" 
+    alt="Paris Street Café" 
+    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+  />
+  <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/50 to-transparent"></div>
+
+  <!-- Badge Superiore & Luogo -->
+  <div class="relative z-10 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="text-[10px] font-mono font-bold text-amber-300 bg-amber-950/80 backdrop-blur-md px-2.5 py-0.5 rounded-full uppercase tracking-wider border border-amber-400/40">
+        🇫🇷 IMMERSIONE PARIGI
+      </span>
+      <span class="text-[10px] font-mono text-white/90 bg-black/40 backdrop-blur-md px-2 py-0.5 rounded-md">
+        Le Marais · Rue de Bretagne
+      </span>
+    </div>
+    <span class="text-xs font-mono text-emerald-400 bg-black/60 px-2 py-0.5 rounded border border-emerald-500/40">
+      Cultura Viva
+    </span>
+  </div>
+
+  <!-- Testo in Sovrimpressione & Vocabolario Contestuale -->
+  <div class="relative z-10 flex flex-wrap items-end justify-between gap-3 pt-4">
+    <div>
+      <h4 class="text-sm sm:text-base font-black text-white leading-tight">
+        “Prendre un café en terrasse”
+      </h4>
+      <p class="text-xs text-slate-300 font-medium mt-0.5">
+        L'arte parigina della conversazione informale e del tempo sospeso.
+      </p>
+    </div>
+    <button class="px-3 py-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-xs border border-slate-900 flex items-center gap-1.5 shadow-md transition-transform hover:scale-105 shrink-0">
+      <span>🔊</span> Pronuncia
     </button>
   </div>
 </div>`
@@ -1046,44 +1187,89 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
   },
 
   // =========================================================================
-  // 7. DATI, STATISTICHE & WIDGET INTERATTIVI
+  // 7. GRAMMATICA & CHEAT-SHEET
   // =========================================================================
   {
-    id: 'stat-metric-150',
-    title: '📊 Contatore Statistica con Numero Gigante & Trend',
-    description: 'Card 1x1 per statistiche, commit o performance con trend positivo',
-    category: '7. Dati & Interattivi',
+    id: 'lang-grammar-verbs-table',
+    title: '📖 Cheat-Sheet Verbi Irregolari & Paradigmi (2x1)',
+    description: 'Tavola sinottica dei paradigmi verbali irregolari più comuni con forma base, passato e participio con evidenziazioni cromatiche',
+    category: '7. Grammatica & Cheat-Sheet',
     type: 'html',
-    code: `<!-- CONTATORE METRICA NUMERO GIGANTE -->
-<div class="col-span-1 row-span-1 p-5 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
-  <div class="flex items-center justify-between">
-    <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-wider">LIGHTHOUSE</span>
-    <span class="text-xs font-mono font-bold text-emerald-600 bg-emerald-100 px-2 py-0.5 rounded-md">+18% ↗</span>
+    code: `<!-- CHEAT-SHEET VERBI IRREGOLARI (2x1) -->
+<div class="col-span-1 sm:col-span-2 row-span-1 p-5 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
+    <div class="flex items-center gap-2">
+      <span class="text-base">📚</span>
+      <span class="text-xs font-black uppercase text-slate-900 tracking-wider">Cheat-Sheet: Verbi Irregolari Chiave</span>
+    </div>
+    <span class="text-[10px] font-mono font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded-full border border-amber-300">
+      🇬🇧 English Irregular Forms
+    </span>
   </div>
-  <div class="my-1">
-    <div class="text-3xl font-black text-slate-900 tracking-tight">99.8%</div>
-    <p class="text-[11px] text-slate-500 font-medium">Punteggio SEO & Performance</p>
+
+  <!-- Tabella Verbi Compatta & Pulita -->
+  <div class="grid grid-cols-4 gap-2 my-1 text-center font-mono text-xs">
+    <div class="bg-slate-50 p-1.5 rounded-xl border border-slate-200">
+      <div class="text-[9px] text-slate-400 font-bold">INFINITIVE</div>
+      <div class="font-black text-slate-900 mt-0.5">Go</div>
+      <div class="font-black text-slate-900">Take</div>
+    </div>
+    <div class="bg-indigo-50 p-1.5 rounded-xl border border-indigo-200">
+      <div class="text-[9px] text-indigo-500 font-bold">PAST SIMPLE</div>
+      <div class="font-black text-indigo-700 mt-0.5">Went</div>
+      <div class="font-black text-indigo-700">Took</div>
+    </div>
+    <div class="bg-emerald-50 p-1.5 rounded-xl border border-emerald-200">
+      <div class="text-[9px] text-emerald-600 font-bold">PAST PARTICIPLE</div>
+      <div class="font-black text-emerald-800 mt-0.5">Gone</div>
+      <div class="font-black text-emerald-800">Taken</div>
+    </div>
+    <div class="bg-amber-50 p-1.5 rounded-xl border border-amber-200">
+      <div class="text-[9px] text-amber-700 font-bold">ITALIANO</div>
+      <div class="font-bold text-slate-800 text-[11px] mt-0.5">Andare</div>
+      <div class="font-bold text-slate-800 text-[11px]">Prendere</div>
+    </div>
+  </div>
+
+  <div class="flex items-center justify-between text-[10px] text-slate-500 pt-1 border-t border-slate-100 font-mono">
+    <span>💡 Trucco: I verbi con <em>-ought / -aught</em> mantengono lo stesso suono (bought, brought, taught).</span>
+    <span class="text-indigo-600 font-bold cursor-pointer">Scarica PDF ↗</span>
   </div>
 </div>`
   },
   {
-    id: 'progress-bar-slot',
-    title: '📊 Barra di Progresso con Percentuale & Target Q3',
-    description: 'Card con barra colorata, target e stato di completamento roadmap',
-    category: '7. Dati & Interattivi',
+    id: 'lang-prepositions-visual-map',
+    title: '🗺️ Mappa Visiva Preposizioni: In, At, On (1x1)',
+    description: 'Guida rapida per non sbagliare mai le preposizioni di luogo e tempo con esempi visivi',
+    category: '7. Grammatica & Cheat-Sheet',
     type: 'html',
-    code: `<!-- BARRA DI PROGRESSO CON TARGET -->
-<div class="col-span-1 row-span-1 p-5 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
+    code: `<!-- MAPPA VISIVA PREPOSIZIONI (IN, AT, ON) (1x1) -->
+<div class="col-span-1 row-span-1 p-5 bg-[#fffbeb] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
   <div class="flex items-center justify-between">
-    <span class="text-[10px] font-mono font-bold text-indigo-600 uppercase tracking-wider">ROADMAP Q3</span>
-    <span class="text-xs font-mono font-black text-slate-900">85%</span>
+    <span class="text-[10px] font-mono font-bold text-amber-900 bg-amber-200 px-2 py-0.5 rounded uppercase">
+      🗺️ PREPOSITIONS HACK
+    </span>
+    <span class="text-[10px] font-mono text-slate-500">Luogo & Tempo</span>
   </div>
 
-  <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden my-2 border border-slate-300">
-    <div class="bg-gradient-to-r from-indigo-500 to-cyan-400 h-full rounded-full w-[85%]"></div>
+  <div class="space-y-1.5 my-1 text-xs">
+    <div class="flex items-center justify-between bg-white/80 p-1.5 rounded-xl border border-amber-200">
+      <span class="font-black font-mono text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded">AT</span>
+      <span class="text-[11px] text-slate-700 font-medium">Punto preciso: <em>at 5 PM, at home</em></span>
+    </div>
+    <div class="flex items-center justify-between bg-white/80 p-1.5 rounded-xl border border-amber-200">
+      <span class="font-black font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">ON</span>
+      <span class="text-[11px] text-slate-700 font-medium">Superficie / Giorno: <em>on Monday, on the bus</em></span>
+    </div>
+    <div class="flex items-center justify-between bg-white/80 p-1.5 rounded-xl border border-amber-200">
+      <span class="font-black font-mono text-rose-700 bg-rose-50 px-2 py-0.5 rounded">IN</span>
+      <span class="text-[11px] text-slate-700 font-medium">Spazio chiuso / Mese: <em>in Rome, in July</em></span>
+    </div>
   </div>
 
-  <p class="text-[10px] text-slate-500 font-mono">18 / 21 funzionalità completate</p>
+  <div class="text-[9px] text-amber-900 font-mono font-bold border-t border-amber-200 pt-1 flex justify-between">
+    <span>Regola piramide: At (preciso) ➔ In (ampio)</span>
+  </div>
 </div>`
   },
 
@@ -1204,5 +1390,541 @@ export const MODULAR_SNIPPETS: CodeSnippet[] = [
     </div>
   </div>
 </footer>`
+  },
+
+  // =========================================================================
+  // 9. LINGUE & POLYGLOT
+  // =========================================================================
+  {
+    id: 'lang-interactive-quiz',
+    title: '🎯 Quiz Vocabolario & Grammatica Interattivo (2x2)',
+    description: 'Quiz a risposta multipla spazioso 2x2 con domanda contestuale, 4 opzioni comode, feedback visivo immediato e spiegazione etimologica svelabile senza overflow',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- QUIZ LINGUE INTERATTIVO A RISPOSTA MULTIPLA (2x2) -->
+<div class="col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-5 sm:p-6 bg-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  
+  <!-- Intestazione Quiz -->
+  <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+    <div class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-sm shadow-xs">
+        🎯
+      </span>
+      <div>
+        <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Quiz Vocabolario Rapido</h3>
+        <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium">Trova il sinonimo più accurato · Livello B2 / C1</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-[10px] sm:text-xs font-mono font-bold bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full border border-amber-300">
+        Quesito 03 / 10
+      </span>
+      <span class="text-[10px] sm:text-xs font-black text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+        +50 XP
+      </span>
+    </div>
+  </div>
+
+  <!-- Domanda Principale -->
+  <div class="my-3 space-y-3">
+    <div class="text-sm sm:text-base font-black text-slate-900 leading-snug">
+      Cosa significa la parola inglese <span class="bg-amber-200 px-2 py-0.5 rounded font-mono text-amber-950">“Ubiquitous”</span>?
+    </div>
+
+    <!-- 4 Opzioni a Scelta con Spaziatura Bilanciata -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
+      <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+        <span class="font-medium text-slate-700">A. Molto raro e prezioso</span>
+        <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+      </button>
+
+      <button class="p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-left flex items-center justify-between font-bold text-emerald-950 shadow-xs">
+        <span>B. Presente ovunque / Onnipresente</span>
+        <span class="text-xs text-emerald-600 font-black">✓ Esatto!</span>
+      </button>
+
+      <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+        <span class="font-medium text-slate-700">C. Antico e fuori uso</span>
+        <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+      </button>
+
+      <button class="p-3 rounded-2xl border-2 border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-all text-left flex items-center justify-between group active:scale-98">
+        <span class="font-medium text-slate-700">D. Rapido e imprevedibile</span>
+        <span class="text-xs font-mono text-slate-400 group-hover:text-slate-900">○</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Spiegazione Etimologica & Esempio -->
+  <div class="text-xs text-slate-700 bg-amber-50/80 rounded-2xl p-3 border border-amber-200 leading-relaxed font-sans">
+    <div class="flex items-center gap-1.5 font-black text-amber-950 text-xs mb-1">
+      <span>💡</span> Spiegazione & Contesto:
+    </div>
+    <div>
+      Deriva dal latino <em>ubique</em> ("dappertutto"). Esempio d'uso: <em>“Smartphones have become ubiquitous in modern society.”</em>
+    </div>
+  </div>
+
+</div>`
+  },
+  {
+    id: 'lang-word-flashcard',
+    title: '🎴 Flashcard Vocabolario & Parola del Giorno (1x1)',
+    description: 'Post-it bento con nastro washi tape, pronuncia fonetica IPA, traduzione e pulsante ascolto audio',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- FLASHCARD VOCABOLARIO / PAROLA DEL GIORNO (1x1) -->
+<div class="relative col-span-1 row-span-1 p-5 bg-[#fffbeb] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] rotate-[-1deg] hover:rotate-0 transition-transform flex flex-col justify-between">
+  <!-- Washi Tape superiore -->
+  <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-300/90 text-amber-950 text-[9px] font-mono font-black px-3 py-0.5 -rotate-2 border-t border-b border-amber-400">
+    PAROLA DEL GIORNO 📖
+  </div>
+
+  <div class="flex items-center justify-between pt-1">
+    <span class="text-[10px] font-mono font-bold text-amber-800 uppercase tracking-wide">
+      Giapponese · JLPT N3
+    </span>
+    <button class="w-7 h-7 rounded-full bg-amber-200 hover:bg-amber-300 text-amber-950 flex items-center justify-center text-xs transition-colors" title="Ascolta Pronuncia">
+      🔊
+    </button>
+  </div>
+
+  <div class="my-1">
+    <div class="flex items-baseline gap-2">
+      <span class="text-xl sm:text-2xl font-black text-slate-900">木漏れ日</span>
+      <span class="text-xs font-mono text-slate-500">Komorebi</span>
+    </div>
+    <div class="text-[11px] font-mono text-indigo-600 font-bold mt-0.5">/ko.mo.ɾe.bi/ · [s.m.]</div>
+    <p class="text-xs text-slate-700 font-medium leading-tight mt-1">
+      La luce del sole filtrata dalle foglie degli alberi.
+    </p>
+  </div>
+
+  <div class="flex items-center justify-between border-t border-amber-200/80 pt-1 text-[10px] text-amber-900 font-bold">
+    <span>❤️ Aggiunta ai Preferiti</span>
+    <span>#Vocabolario</span>
+  </div>
+</div>`
+  },
+  {
+    id: 'lang-fill-the-blank',
+    title: '✏️ Esercizio Completa la Frase (Cloze Test) (2x2)',
+    description: 'Esercizio grammaticale bento 2x2 spazioso con frase cloze, opzioni multiple comode, regola grammaticale e zero overflow',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- ESERCIZIO: COMPLETA LA FRASE (CLOZE TEST) (2x2) -->
+<div class="col-span-1 sm:col-span-2 row-span-2 min-h-[320px] p-5 sm:p-6 bg-[#f0fdf4] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  
+  <!-- Header Cloze Test -->
+  <div class="flex items-center justify-between pb-3 border-b border-emerald-200">
+    <div class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-black text-sm shadow-xs">
+        ✏️
+      </span>
+      <div>
+        <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Completa la Frase (Cloze Test)</h3>
+        <p class="text-[10px] sm:text-[11px] text-emerald-800 font-medium">Grammatica Avanzata · Livello C1</p>
+      </div>
+    </div>
+    <span class="text-[10px] sm:text-xs font-mono font-bold bg-emerald-100 text-emerald-950 px-2.5 py-1 rounded-full border border-emerald-300">
+      Condizionali Irreali
+    </span>
+  </div>
+
+  <!-- Frase da Completare -->
+  <div class="my-3 space-y-3">
+    <div class="text-sm sm:text-base font-black text-slate-900 leading-relaxed bg-white/70 p-3.5 rounded-2xl border border-emerald-200">
+      “If I <span class="border-b-2 border-dashed border-emerald-600 font-mono text-emerald-700 px-2 py-0.5 bg-emerald-100 rounded">_______</span> earlier this morning, I wouldn't have missed the flight.”
+    </div>
+    
+    <!-- 3 Opzioni a Scelta con Spazio Generoso -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
+      <button class="p-3 text-xs sm:text-sm font-bold bg-white border-2 border-slate-200 rounded-xl text-slate-700 hover:border-slate-900 transition-colors text-center">
+        left
+      </button>
+      <button class="p-3 text-xs sm:text-sm font-black bg-emerald-600 text-white rounded-xl shadow-xs border-2 border-emerald-700 text-center">
+        had left ✓
+      </button>
+      <button class="p-3 text-xs sm:text-sm font-bold bg-white border-2 border-slate-200 rounded-xl text-slate-700 hover:border-slate-900 transition-colors text-center">
+        would leave
+      </button>
+    </div>
+  </div>
+
+  <!-- Box Regola Grammaticale & Contesto -->
+  <div class="space-y-1.5 text-xs text-emerald-950 bg-white/90 p-3 rounded-2xl border border-emerald-300">
+    <div class="font-bold flex items-center justify-between">
+      <span>💡 Regola: <strong>Third Conditional (Ipotesi Irreale Passata)</strong></span>
+      <span class="font-mono text-[10px] text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded">Formula: If + Past Perfect</span>
+    </div>
+    <p class="text-[11px] text-emerald-900 leading-snug">
+      Si usa <em>had left</em> perché l'azione si riferisce a una situazione passata non verificatasi e alle sue conseguenze immaginarie.
+    </p>
+  </div>
+
+</div>`
+  },
+  {
+    id: 'lang-header-multilingual',
+    title: '🧭 Header Multilingua con Language Switcher & Pill Navigation (Header)',
+    description: 'Header con selettore lingue pillola (IT, EN, ES, JA), menu di navigazione sempre visibile e pulsante traduzione',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- HEADER MULTILINGUA CON SWITCHER (Sempre Visibile) -->
+<header class="w-full max-w-5xl mx-auto mb-8">
+  <div class="bg-white border-2 border-slate-900 rounded-3xl p-3.5 sm:px-6 sm:py-4 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+    
+    <!-- Logo & Titolo -->
+    <div class="flex items-center gap-3 min-w-max">
+      <span class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-600 text-white font-black text-lg flex items-center justify-center shadow-md">
+        🌍
+      </span>
+      <div>
+        <h1 class="font-black text-slate-900 text-sm sm:text-base leading-tight">Polyglot<span class="text-emerald-600">.Studio</span></h1>
+        <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Traduzioni & Competenze Internazionali</p>
+      </div>
+    </div>
+
+    <!-- Menu & Switcher Lingua (Sempre Visibili) -->
+    <div class="flex items-center gap-2 sm:gap-4 flex-wrap">
+      <!-- Nav Menu -->
+      <nav class="flex items-center gap-1 sm:gap-2 text-xs font-black text-slate-700 bg-slate-100 p-1 rounded-2xl border border-slate-200">
+        <a href="#lingue" class="px-2.5 py-1 rounded-xl bg-white text-emerald-700 shadow-xs">Lingue</a>
+        <a href="#corsi" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Corsi</a>
+        <a href="#risorse" class="px-2.5 py-1 rounded-xl hover:bg-white hover:text-emerald-600 transition-all">Risorse</a>
+      </nav>
+
+      <!-- Language Switcher Pill -->
+      <div class="flex items-center bg-slate-100 p-0.5 rounded-2xl border border-slate-300 text-[11px] font-black">
+        <button class="px-2 py-1 bg-emerald-500 text-white rounded-xl shadow-xs">🇮🇹 IT</button>
+        <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">EN</button>
+        <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">ES</button>
+        <button class="px-2 py-1 text-slate-600 hover:text-slate-900 transition-colors">JA</button>
+      </div>
+
+      <button class="px-3.5 py-2 bg-emerald-500 hover:bg-emerald-400 text-white font-black rounded-xl text-xs border-2 border-slate-900 shadow-[2px_2px_0px_0px_rgba(15,23,42,1)] transition-transform hover:scale-105 shrink-0">
+        Traduci ✉️
+      </button>
+    </div>
+
+  </div>
+</header>`
+  },
+  {
+    id: 'lang-listening-audio',
+    title: '🎧 Audio Listening & Trascrizione Fonetica IPA (1x1)',
+    description: 'Player audio interattivo con forma d’onda simulata, trascrizione IPA e punteggio di pronuncia',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- AUDIO LISTENING & PRONUNCIA IPA (1x1) -->
+<div class="col-span-1 row-span-1 p-5 bg-[#0f172a] text-white border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
+  <div class="flex items-center justify-between">
+    <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-wider flex items-center gap-1.5">
+      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+      <span>PRONUNCIA LAB</span>
+    </span>
+    <span class="text-[10px] font-mono text-emerald-400 font-bold bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-500/40">
+      98% MATCH ⭐
+    </span>
+  </div>
+
+  <div class="my-1">
+    <div class="flex items-center justify-between">
+      <div class="text-base font-black text-white">“Thoroughly”</div>
+      <span class="text-[10px] font-mono text-slate-400">UK · RP</span>
+    </div>
+    <div class="text-xs font-mono text-cyan-300 font-bold mt-0.5">/ˈθʌr.ə.li/</div>
+
+    <!-- Forma d'Onda Audio Simulata -->
+    <div class="flex items-center gap-1 h-6 my-2 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800">
+      <span class="w-1 bg-cyan-400 h-2 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-4 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-5 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-3 rounded-full"></span>
+      <span class="w-1 bg-cyan-300 h-6 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-4 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-2 rounded-full"></span>
+      <span class="w-1 bg-cyan-300 h-5 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-3 rounded-full"></span>
+      <span class="w-1 bg-cyan-400 h-1 rounded-full"></span>
+    </div>
+  </div>
+
+  <div class="flex items-center justify-between pt-1 border-t border-slate-800 text-[10px] font-mono">
+    <button class="flex items-center gap-1 px-2.5 py-1 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-lg transition-colors">
+      <span>▶ Riascolta</span>
+    </button>
+    <span class="text-slate-400">Velocità: <strong>0.75x</strong> | <strong>1.0x</strong></span>
+  </div>
+</div>`
+  },
+  {
+    id: 'lang-translation-compare',
+    title: '🌐 Comparatore Frasi Parallelo Multilingue (2x2)',
+    description: 'Card bento 2x2 spaziosa con stessa frase confrontata in 4 lingue (IT, EN, ES, FR), contesti d\'uso, tono formale e zero overflow',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- COMPARATORE DI TRADUZIONE MULTILINGUA (2x2) -->
+<div class="col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-5 sm:p-6 bg-[#f8fafc] border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  
+  <!-- Header Comparatore -->
+  <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+    <div class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-black text-sm shadow-xs">
+        💬
+      </span>
+      <div>
+        <h3 class="text-xs sm:text-sm font-black uppercase text-slate-900 tracking-wider">Traduzione Parallela & Registro</h3>
+        <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium">Corrispondenza semantica · Registro Formale / Business</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-1.5">
+      <span class="text-[10px] sm:text-xs bg-indigo-100 text-indigo-950 font-bold px-2.5 py-1 rounded-full border border-indigo-200">
+        Diplomatico
+      </span>
+      <span class="text-[10px] sm:text-xs bg-emerald-100 text-emerald-950 font-black px-2 py-1 rounded-full border border-emerald-300">
+        100% Match
+      </span>
+    </div>
+  </div>
+
+  <!-- 4 Blocchi Lingua in Griglia 2x2 con Spazio Generoso -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 my-3 text-xs sm:text-sm">
+    <!-- Italiano -->
+    <div class="bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-2xs flex flex-col justify-between">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1">
+          <span>🇮🇹</span> ITALIANO
+        </span>
+        <span class="text-[10px] text-indigo-600 font-bold bg-indigo-50 px-1.5 py-0.5 rounded">Originale</span>
+      </div>
+      <p class="font-bold text-slate-900 leading-snug">
+        “Restiamo a vostra completa disposizione per qualsiasi chiarimento o richiesta.”
+      </p>
+    </div>
+
+    <!-- Inglese -->
+    <div class="bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-2xs flex flex-col justify-between">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1">
+          <span>🇬🇧</span> ENGLISH
+        </span>
+        <span class="text-[10px] text-emerald-700 font-bold bg-emerald-50 px-1.5 py-0.5 rounded">UK Corporate</span>
+      </div>
+      <p class="font-bold text-slate-900 leading-snug">
+        “Please do not hesitate to contact us should you require any further information.”
+      </p>
+    </div>
+
+    <!-- Spagnolo -->
+    <div class="bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-2xs flex flex-col justify-between">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1">
+          <span>🇪🇸</span> ESPAÑOL
+        </span>
+        <span class="text-[10px] text-amber-700 font-bold bg-amber-50 px-1.5 py-0.5 rounded">Cortesía Alta</span>
+      </div>
+      <p class="font-bold text-slate-900 leading-snug">
+        “Quedamos a su entera disposición para cualquier aclaración que estime oportuna.”
+      </p>
+    </div>
+
+    <!-- Francese -->
+    <div class="bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-2xs flex flex-col justify-between">
+      <div class="flex items-center justify-between mb-1">
+        <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1">
+          <span>🇫🇷</span> FRANÇAIS
+        </span>
+        <span class="text-[10px] text-purple-700 font-bold bg-purple-50 px-1.5 py-0.5 rounded">Protocolaire</span>
+      </div>
+      <p class="font-bold text-slate-900 leading-snug">
+        “Nous restons à votre entière disposition pour tout renseignement complémentaire.”
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer con Azioni & Audio -->
+  <div class="flex items-center justify-between pt-2 border-t border-slate-200 text-xs font-mono">
+    <div class="flex items-center gap-2 text-slate-600">
+      <span>🔊 Ascolta tutte le 4 pronunce</span>
+    </div>
+    <button class="px-3 py-1 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-bold transition-colors">
+      Copia Testi ↗
+    </button>
+  </div>
+
+</div>`
+  },
+  {
+    id: 'lang-kanji-stroke-card',
+    title: '✍️ Card Caratteri & Scrittura Orientale (Kanji / Hanzi) (1x1)',
+    description: 'Scheda con ideogramma grande (夢), scomposizione tratti, radicale, pronunce On/Kun e mnemonica',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- CARD CARATTERE ORIENTALE & KANJI (1x1) -->
+<div class="relative col-span-1 row-span-1 p-5 bg-[#faf5ff] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between">
+  <div class="flex items-center justify-between">
+    <span class="text-[10px] font-mono font-bold text-purple-900 uppercase tracking-wider bg-purple-200 px-2 py-0.5 rounded">
+      KANJI FOCUS · JLPT N3
+    </span>
+    <span class="text-xs font-mono text-purple-700 font-bold">13 Tratti</span>
+  </div>
+
+  <div class="flex items-center gap-4 my-1">
+    <div class="w-16 h-16 rounded-2xl bg-white border-2 border-purple-300 flex items-center justify-center text-4xl font-serif text-slate-900 shadow-inner">
+      夢
+    </div>
+    <div>
+      <div class="text-base font-black text-purple-950">Yume · Sogno</div>
+      <div class="text-[11px] font-mono text-purple-800">ON: ム (MU)</div>
+      <div class="text-[11px] font-mono text-purple-800">KUN: ゆめ (yume)</div>
+    </div>
+  </div>
+
+  <div class="bg-purple-100/80 p-2 rounded-xl text-[10px] text-purple-950 font-medium border border-purple-200">
+    💡 Mnemonica: Erba 🌱 + Occhi 👀 + Corona 👑 sotto la notte.
+  </div>
+</div>`
+  },
+  {
+    id: 'lang-false-friends-radar',
+    title: '⚠️ Radar Falsi Amici & Trappole di Traduzione (1x1)',
+    description: 'Card bento bicolore per evitare i falsi amici più ingannevoli (es. Actually ≠ Attualmente) con spiegazione chiara',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- TRAPPOLA DEI FALSI AMICI (FALSE FRIENDS ALERT) (1x1) -->
+<div class="relative col-span-1 row-span-1 p-5 bg-[#fff1f2] text-slate-900 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] rotate-1 hover:rotate-0 transition-transform flex flex-col justify-between">
+  <!-- Washi Tape pericolo -->
+  <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-rose-500 text-white text-[9px] font-mono font-black px-3 py-0.5 -rotate-1 border-t border-b border-rose-700 uppercase tracking-widest shadow-xs">
+    ⚠️ FALSE FRIEND ALERT
+  </div>
+
+  <div class="flex items-center justify-between pt-1">
+    <span class="text-xs font-black text-rose-950">Inglese ⇄ Italiano</span>
+    <span class="text-[10px] bg-rose-200 text-rose-900 font-mono font-bold px-1.5 rounded">Frequenza: Alta</span>
+  </div>
+
+  <div class="my-1 space-y-1 text-xs">
+    <div class="font-mono text-base font-black text-slate-950 flex items-center justify-between">
+      <span>“Actually”</span>
+      <span class="text-rose-600 text-xs font-bold font-sans">≠ Attualmente</span>
+    </div>
+
+    <div class="space-y-1 bg-white p-2 rounded-xl border border-rose-200">
+      <div class="flex items-start gap-1.5 text-[11px]">
+        <span class="text-rose-600 font-bold shrink-0">❌ NON:</span>
+        <span class="text-slate-600">Adesso / In questo periodo</span>
+      </div>
+      <div class="flex items-start gap-1.5 text-[11px]">
+        <span class="text-emerald-700 font-black shrink-0">✅ MA:</span>
+        <span class="text-slate-900 font-bold">In realtà / A dire il vero</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-[10px] text-rose-900 font-medium border-t border-rose-200 pt-1">
+    💡 Per "attualmente" usa: <strong>Currently</strong> o <strong>Nowadays</strong>.
+  </div>
+</div>`
+  },
+  {
+    id: 'lang-travel-dialogue',
+    title: '☕ Dialogo Situazionale & Frasario da Viaggio (2x2)',
+    description: 'Simulazione di dialogo reale A/B 2x2 spaziosa (ordinare al bar a Parigi) con battute bilingue chiare, audio e consigli culturali senza overflow',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- DIALOGO SITUAZIONALE & ROLEPLAY DA VIAGGIO (2x2) -->
+<div class="col-span-1 sm:col-span-2 row-span-2 min-h-[340px] p-5 sm:p-6 bg-[#f8fafc] border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] flex flex-col justify-between overflow-hidden">
+  
+  <!-- Header Dialogo -->
+  <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+    <div class="flex items-center gap-2.5">
+      <span class="w-8 h-8 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-black text-sm shadow-xs">
+        ☕
+      </span>
+      <div>
+        <h3 class="text-xs sm:text-sm font-black text-slate-900 uppercase tracking-wider">Dialogo Reale: Al Bar a Parigi</h3>
+        <p class="text-[10px] sm:text-[11px] text-slate-500 font-medium">Francese pratico · Ordinare con scioltezza naturale</p>
+      </div>
+    </div>
+    <span class="text-[10px] sm:text-xs font-mono font-bold bg-indigo-100 text-indigo-950 px-2.5 py-1 rounded-full border border-indigo-200">
+      🇫🇷 Situational French
+    </span>
+  </div>
+
+  <!-- Battute di Dialogo Spaziose -->
+  <div class="space-y-2.5 my-3 text-xs sm:text-sm">
+    <!-- Battuta A (Tu) -->
+    <div class="flex items-start gap-3">
+      <span class="w-8 h-8 rounded-xl bg-slate-900 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
+        Tu
+      </span>
+      <div class="bg-white p-3 rounded-2xl border-2 border-slate-200 shadow-2xs flex-1">
+        <p class="font-bold text-slate-900 text-xs sm:text-sm leading-snug">
+          “Bonjour ! Un café allongé et un croissant au beurre, s'il vous plaît.”
+        </p>
+        <span class="text-[11px] text-slate-500 font-medium mt-0.5 block">
+          “Buongiorno! Un caffè lungo e un cornetto al burro, per favore.”
+        </span>
+      </div>
+    </div>
+
+    <!-- Battuta B (Barista) -->
+    <div class="flex items-start gap-3">
+      <span class="w-8 h-8 rounded-xl bg-indigo-600 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
+        Bar
+      </span>
+      <div class="bg-indigo-50/90 p-3 rounded-2xl border-2 border-indigo-200 shadow-2xs flex-1">
+        <p class="font-bold text-indigo-950 text-xs sm:text-sm leading-snug">
+          “Avec grand plaisir ! Sur place ou à emporter ?”
+        </p>
+        <span class="text-[11px] text-indigo-700 font-medium mt-0.5 block">
+          “Con molto piacere! Da consumare qui o da asporto?”
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Box Consigli Culturali & Audio -->
+  <div class="bg-amber-50/90 p-3 rounded-2xl border border-amber-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+    <div class="text-amber-950 font-medium text-[11px] sm:text-xs">
+      💡 Galateo linguistico: in Francia saluta sempre con <strong>“Bonjour”</strong> prima di ordinare!
+    </div>
+    <button class="px-3 py-1 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black rounded-xl text-[11px] border border-slate-900 flex items-center gap-1 shrink-0 transition-transform active:scale-95 shadow-xs">
+      <span>🔊</span> Ascolta Audio
+    </button>
+  </div>
+
+</div>`
+  },
+  {
+    id: 'lang-idiom-memo',
+    title: '💬 Memo Idiomatico & Modi di Dire Culturali (1x1)',
+    description: 'Post-it giallo con spilla contenente un modo di dire idiomatico, significato culturale e pronuncia',
+    category: '9. Lingue & Polyglot',
+    type: 'html',
+    code: `<!-- MEMO MODI DI DIRE & IDIOMS (1x1) -->
+<div class="relative col-span-1 row-span-1 p-5 bg-[#fef9c3] text-amber-950 border-2 border-slate-900 rounded-3xl shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] rotate-[1.5deg] hover:rotate-0 transition-transform flex flex-col justify-between">
+  <div class="absolute -top-3 left-6 text-xl filter drop-shadow-xs select-none">
+    📌
+  </div>
+
+  <div class="flex items-center justify-between pl-6">
+    <span class="text-[10px] font-black text-amber-900 tracking-wider uppercase">MODO DI DIRE</span>
+    <span class="text-[9px] bg-amber-300 text-amber-950 font-black px-2 py-0.5 rounded-full">🇬🇧 Idiom</span>
+  </div>
+
+  <div class="my-1">
+    <div class="text-sm font-black text-slate-900">“Break a leg!”</div>
+    <div class="text-[11px] text-amber-800 font-bold mt-0.5">Traduzione letterale: Rompiti una gamba</div>
+    <p class="text-xs text-slate-800 font-medium mt-1 leading-snug">
+      Significato reale: <strong>Buona fortuna!</strong> Usato specialmente nel teatro e prima di un esame importante.
+    </p>
+  </div>
+
+  <div class="text-[10px] text-amber-900 font-mono font-bold border-t border-amber-300 pt-1 flex justify-between">
+    <span>Equivalente: In bocca al lupo 🐺</span>
+  </div>
+</div>`
   }
 ];
